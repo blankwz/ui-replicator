@@ -1,0 +1,18 @@
+[
+  {
+    "id": "example",
+    "label": "Example (delete me)",
+    "platform": "macos",
+    "tier": "C",
+    "stack": "swiftui",
+    "src": "variants/example/index.html",
+    "width": 1000,
+    "height": 640,
+    "windowTitle": "Example",
+    "chrome": "frame",
+    "scenarios": ["empty", "loading", "error"],
+    "coverage": "3/3 screens",
+    "source": "macos/Sources/App/ContentView.swift",
+    "notes": "Replace this entry. Fields: id, label, platform(web|macos|windows|linux|ios|android|tray|tray-mac|tray-win), tier(A|B|C), stack, src, width, height, windowTitle, chrome(frame|none), url(web), statusBarInk(mobile), trayIcon(tray), scenarios[], coverage, source, notes."
+  }
+]

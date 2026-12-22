@@ -1,0 +1,7 @@
+.DS_Store
+.runtime/
+__pycache__/
+*.pyc
+.ui-src/
+.ui-replicator-src/
+*-ui-replica/

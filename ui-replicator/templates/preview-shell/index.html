@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UI Replica Preview</title>
+<link rel="stylesheet" href="shell/shell.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="brand"><span class="dot"></span><strong id="title">UI Replica</strong><span id="subtitle" class="muted"></span></div>
+    <nav id="tabs" class="tabs" role="tablist"></nav>
+    <div class="controls">
+      <label class="ctl">场景
+        <select id="scenario"><option value="">default</option></select>
+      </label>
+      <label class="ctl">缩放
+        <select id="zoom">
+          <option value="fit">适应</option><option value="1">100%</option><option value="0.75">75%</option><option value="0.5">50%</option>
+        </select>
+      </label>
+      <button id="theme" class="btn" title="切换浅色/深色（发送给变体）">深色</button>
+      <button id="frameToggle" class="btn" title="显示/隐藏设备外框">外框</button>
+      <button id="info" class="btn" title="显示变体说明">说明</button>
+      <a id="open" class="btn" target="_blank" title="新窗口单独打开当前变体">独立打开</a>
+    </div>
+  </header>
+  <main id="stage" class="stage">
+    <div id="scaler" class="scaler">
+      <div id="device" class="device"></div>
+    </div>
+    <aside id="panel" class="panel" hidden>
+      <h3 id="pTitle"></h3>
+      <dl id="pMeta"></dl>
+      <div id="pNotes" class="notes"></div>
+    </aside>
+  </main>
+  <script src="shell/shell.js"></script>
+</body>
+</html>

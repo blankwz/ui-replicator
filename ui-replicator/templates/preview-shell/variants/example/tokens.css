@@ -1,0 +1,61 @@
+/* Design tokens. Fill EVERY value from the source (analysis/ui_manifest.json -> tokens) and mark guesses with  [推测].
+ * Light values in :root, dark overrides in [data-theme="dark"]. Keep names stable; base.css depends on them. */
+:root {
+  /* platform font stack: pick one per platform (see references/platform-conventions.md) */
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI Variable", "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* color */
+  --bg: #ffffff;            /* window / page background */
+  --bg-elev: #f6f6f7;       /* sidebars, cards */
+  --bg-sunken: #eeeef0;     /* inputs, wells */
+  --ink: #1d1d1f;           /* primary text */
+  --ink-2: #6e6e73;         /* secondary text */
+  --ink-3: #a1a1a6;         /* tertiary / placeholder */
+  --line: rgba(0, 0, 0, .1);
+  --accent: #0a84ff;
+  --accent-ink: #ffffff;    /* text on accent */
+  --accent-soft: rgba(10, 132, 255, .14);
+  --danger: #ff3b30;
+  --success: #34c759;
+  --warning: #ff9f0a;
+
+  /* interaction overlays (hover / pressed / selected) */
+  --hover: rgba(0, 0, 0, .05);
+  --pressed: rgba(0, 0, 0, .09);
+  --selected: rgba(0, 0, 0, .08);
+  --focus-ring: 0 0 0 3px rgba(10, 132, 255, .45);
+
+  /* type scale */
+  --fs-xs: 11px; --fs-sm: 12px; --fs-md: 13px; --fs-lg: 15px; --fs-xl: 20px; --fs-2xl: 28px;
+  --fw-regular: 400; --fw-medium: 500; --fw-semibold: 600; --fw-bold: 700;
+
+  /* shape + space */
+  --r-sm: 4px; --r-md: 6px; --r-lg: 10px; --r-xl: 14px; --r-pill: 999px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px;
+  --hit: 28px;              /* min control height: macOS 22-28, Windows 32, iOS 44, Android 48 */
+
+  /* elevation + material */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, .08);
+  --shadow-2: 0 6px 24px rgba(0, 0, 0, .14);
+  --shadow-menu: 0 0 0 .5px rgba(0, 0, 0, .2), 0 10px 30px rgba(0, 0, 0, .18);
+  --material: rgba(246, 246, 247, .78);
+  --blur: saturate(180%) blur(20px);
+
+  /* motion */
+  --dur-fast: 120ms; --dur: 200ms; --dur-slow: 320ms;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+
+  /* tooltip */
+  --tip-delay: 600ms;       /* macOS ~1000ms, Windows ~500ms, web title ~700ms */
+  --tip-bg: rgba(40, 40, 40, .95); --tip-ink: #fff;
+}
+[data-theme="dark"] {
+  --bg: #1e1e1e; --bg-elev: #262628; --bg-sunken: #161618;
+  --ink: #f5f5f7; --ink-2: #a1a1a6; --ink-3: #6e6e73; --line: rgba(255, 255, 255, .12);
+  --hover: rgba(255, 255, 255, .06); --pressed: rgba(255, 255, 255, .1); --selected: rgba(255, 255, 255, .1);
+  --material: rgba(38, 38, 40, .72);
+  --shadow-menu: 0 0 0 .5px rgba(255, 255, 255, .15), 0 10px 30px rgba(0, 0, 0, .5);
+  --tip-bg: rgba(235, 235, 235, .96); --tip-ink: #111;
+}
